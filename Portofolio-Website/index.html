@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adit · Web Developer</title>
+  <meta name="description" content="Portofolio Adit, web developer. Aplikasi web dari skema basis data sampai layar terakhir: Laravel, React, dan Java.">
+  <meta name="theme-color" content="#0f1419">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f1419'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23e0a458' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <a class="skip" href="#main">Lompat ke konten</a>
+
+  <header class="head" id="head">
+    <div class="wrap head__in">
+      <a class="mark" href="#atas">Rizky aditia<span>.</span></a>
+
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <a href="#tentang">Tentang</a>
+        <a href="#karya">Karya</a>
+        <a href="#cara-kerja">Cara kerja</a>
+        <a href="#alat">Alat</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <a class="head__mail" href="mailto:adit@example.com">Email <span aria-hidden="true">↗</span></a>
+
+      <button class="burger" id="burger" type="button"
+              aria-expanded="false" aria-controls="nav" aria-label="Buka menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="atas">
+      <div class="wrap hero__in">
+
+        <div class="hero__copy">
+          <p class="eyebrow">Portofolio · 2026</p>
+
+          <h1 class="hero__name">Rizky aditia<span>.</span></h1>
+
+          <p class="hero__role">Web developer</p>
+
+          <p class="hero__lede">
+            Saya membangun aplikasi web dari skema basis data sampai layar terakhir.
+            Lebih suka satu alur selesai daripada sepuluh fitur setengah jadi.
+          </p>
+
+          <div class="hero__act">
+            <a class="btn btn--ink" href="#karya">
+              Lihat karya
+              <span class="btn__arrow" aria-hidden="true">↓</span>
+            </a>
+            <a class="btn btn--line" href="#kontak">Hubungi saya</a>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <figure class="portrait">
+            <div class="portrait__frame">
+              <!-- GANTI FOTO: timpa assets/img/profil.jpg (rasio 4:5) -->
+              <img src="assets/img/profil.jpg" alt="Foto Adit" width="800" height="1000"
+                   onerror="this.classList.add('is-missing')">
+              <span class="portrait__mono" aria-hidden="true">A</span>
+            </div>
+
+            <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true">
+              <defs>
+                <path id="stampPath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"></path>
+              </defs>
+              <circle class="stamp__bg" cx="60" cy="60" r="57"></circle>
+              <circle cx="60" cy="60" r="53" fill="none" stroke="currentColor" stroke-width="1"></circle>
+              <circle cx="60" cy="60" r="34" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="1.5 4"></circle>
+              <text class="stamp__ring">
+                <textPath href="#stampPath" startOffset="0">Terbuka untuk peluang · 2026 · </textPath>
+              </text>
+              <text class="stamp__center" x="60" y="69">A</text>
+            </svg>
+
+            <figcaption class="portrait__cap">
+              <span>Adit</span>
+              <span>Indonesia</span>
+            </figcaption>
+          </figure>
+        </div>
+
+      </div>
+
+      <div class="wrap">
+        <dl class="facts">
+          <div>
+            <dt>Peran</dt>
+            <dd>Web developer</dd>
+          </div>
+          <div>
+            <dt>Fokus</dt>
+            <dd>Full-stack web</dd>
+          </div>
+          <div>
+            <dt>Stack</dt>
+            <dd>Laravel · React · Java</dd>
+          </div>
+          <div>
+            <dt>Status</dt>
+            <dd><span class="dot"></span>Terbuka untuk peluang</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ================= TENTANG ================= -->
+    <section class="sec" id="tentang">
+      <div class="wrap">
+        <header class="sec__head">
+          <p class="sec__num">01</p>
+          <h2 class="sec__title">Tentang</h2>
+          <p class="sec__note">Cara saya belajar, bekerja, dan menilai hasil sendiri.</p>
+        </header>
+
+        <div class="about">
+          <div class="about__body">
+            <p class="about__lead">
+              Saya Adit, web developer yang belajar dengan membangun.
+              Kebanyakan yang saya tahu datang dari proyek yang dicoba sampai alurnya selesai.
+            </p>
+            <p>
+              Saya mulai dari sisi server: skema basis data, relasi, dan aturan bisnis.
+              Setelah itu baru antarmuka. Halaman yang baik, menurut saya, adalah halaman
+              yang membuat orang tidak perlu berpikir dua kali untuk menyelesaikan urusannya.
+            </p>
+            <p>
+              Saat ini saya banyak mengerjakan proyek web dengan Laravel, React, dan Java.
+              Saya juga sedang membiasakan diri menulis lebih sedikit kode, menguji alur
+              yang paling mungkin rusak, dan mencatat apa yang belum selesai.
+            </p>
+          </div>
+
+          <aside class="about__aside">
+            <h3 class="aside__h">Ringkas</h3>
+            <dl class="mini">
+              <div>
+                <dt>Fokus</dt>
+                <dd>Full-stack web</dd>
+              </div>
+              <div>
+                <dt>Utama</dt>
+                <dd>Laravel · React</dd>
+              </div>
+              <div>
+                <dt>Juga</dt>
+                <dd>Java · Spring Boot</dd>
+              </div>
+              <div>
+                <dt>Data</dt>
+                <dd>MySQL · MariaDB</dd>
+              </div>
+              <div>
+                <dt>Status</dt>
+                <dd><span class="dot"></span>Terbuka untuk peluang</dd>
+              </div>
+            </dl>
+            <p class="about__quote">
+              Tidak ada persentase skill di halaman ini.
+              Yang bisa dinilai ada di bagian Karya.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KARYA ================= -->
+    <section class="sec" id="karya">
+      <div class="wrap">
+        <header class="sec__head">
+          <p class="sec__num">02</p>
+          <h2 class="sec__title">Karya</h2>
+          <p class="sec__note">Empat proyek, ditampilkan seluruhnya. Tidak ada yang disembunyikan di balik klik.</p>
+        </header>
+
+        <!-- Portofolio -->
+        <article class="work" id="work-portofolio">
+          <header class="work__head">
+            <span class="work__num">01</span>
+            <div class="work__id">
+              <h3 class="work__title">Portofolio ini</h3>
+              <p class="work__lede">Satu halaman statis, tanpa framework dan tanpa build step.</p>
+            </div>
+            <p class="work__meta">Halaman pribadi<br>2026</p>
+            <p class="work__stack">HTML · CSS · JavaScript</p>
+          </header>
+
+          <div class="work__body">
+            <div class="sheet">
+              <div class="sheet__col">
+                <h4 class="sheet__h">Yang dibangun</h4>
+                <ul class="ticks">
+                  <li>Satu halaman statis; cukup dibuka lewat XAMPP atau file langsung.</li>
+                  <li>Tipografi editorial, garis tipis, dan satu aksen. Tanpa kartu dan bayangan.</li>
+                  <li>Menu mobile dengan focus trap, scrollspy, dan prefers-reduced-motion.</li>
+                  <li>Seluruh konten tetap terbaca tanpa JavaScript.</li>
+                </ul>
+              </div>
+
+              <div class="sheet__col">
+                <h4 class="sheet__h">Keputusan</h4>
+                <ol class="decisions">
+                  <li>
+                    <strong>Tanpa framework.</strong>
+                    Halaman ini tidak butuh React. Menambah dependensi hanya menambah
+                    yang harus dirawat.
+                  </li>
+                  <li>
+                    <strong>Efek secukupnya.</strong>
+                    Reveal saat scroll dan hover sederhana. Tidak ada animasi yang
+                    menahan konten atau memaksa klik.
+                  </li>
+                  <li>
+                    <strong>Token di satu tempat.</strong>
+                    Semua warna ada di <code>:root</code>. Mengganti palet cukup
+                    mengubah satu blok.
+                  </li>
+                </ol>
+
+                <pre class="code"><code>:root {
+  --paper: #0f1419;
+  --ink:   #f1ede4;
+  --accent:#e0a458;
+}</code></pre>
+              </div>
+            </div>
+
+            <ul class="chips" aria-label="Teknologi portofolio">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Flappy Bird -->
+        <article class="work" id="work-flappy">
+          <figure class="work__media">
+            <a class="work__media__link" href="assets/img/proyek-flappy.jpg" data-caption="Flappy Bird — game browser">
+              <img src="assets/img/proyek-flappy.jpg" alt="Tangkapan layar Flappy Bird: burung melewati rintangan api dengan tombol Replay"
+                 width="1132" height="620" loading="lazy">
+            </a>
+            <figcaption class="work__tag"><span>02</span>Game browser</figcaption>
+          </figure>
+
+          <header class="work__head">
+            <span class="work__num">02</span>
+            <div class="work__id">
+              <h3 class="work__title">Flappy Bird</h3>
+              <p class="work__lede">Satu tombol, rintangan bergerak, skor, dan layar replay setelah tabrakan.</p>
+            </div>
+            <p class="work__meta">Game browser<br>2026</p>
+            <p class="work__stack">HTML · CSS · JavaScript</p>
+          </header>
+
+          <div class="work__body">
+            <div class="sheet">
+              <div class="sheet__col">
+                <h4 class="sheet__h">Yang dibangun</h4>
+                <ul class="ticks">
+                  <li>Kendali satu tombol: setiap tekan menambah gaya angkat.</li>
+                  <li>Rintangan bergerak dari kanan ke kiri, skor bertambah saat terlewati.</li>
+                  <li>Tabrakan menghentikan permainan dan menampilkan tombol replay.</li>
+                </ul>
+              </div>
+
+              <div class="sheet__col">
+                <h4 class="sheet__h">Catatan</h4>
+                <p>
+                  Latihan satu layar: satu mekanik, satu kondisi selesai. Posisi dan
+                  tabrakan dihitung terpisah dari gambar latar, jadi kecepatan permainan
+                  bisa diubah tanpa menyentuh aset.
+                </p>
+              </div>
+            </div>
+
+            <ul class="chips" aria-label="Teknologi Flappy Bird">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Brilio -->
+        <article class="work" id="work-brilio">
+          <figure class="work__media">
+            <a class="work__media__link" href="assets/img/proyek-brilio-full.jpg" data-caption="Brilio — landing page">
+              <img src="assets/img/proyek-brilio.jpg" alt="Tangkapan layar landing page Brilio: judul serif besar, navigasi minimal, dan bagian selected works"
+                 width="1326" height="746" loading="lazy">
+            </a>
+            <figcaption class="work__tag"><span>03</span>Landing page</figcaption>
+          </figure>
+
+          <header class="work__head">
+            <span class="work__num">03</span>
+            <div class="work__id">
+              <h3 class="work__title">Brilio</h3>
+              <p class="work__lede">Landing page studio kreatif: judul besar, ruang kosong, dan karya yang jadi pusat halaman.</p>
+            </div>
+            <p class="work__meta">Landing page<br>2026</p>
+            <p class="work__stack">HTML · CSS · JavaScript</p>
+          </header>
+
+          <div class="work__body">
+            <div class="sheet">
+              <div class="sheet__col">
+                <h4 class="sheet__h">Yang dibangun</h4>
+                <ul class="ticks">
+                  <li>Hero satu layar: nama studio, satu kalimat perkenalan, satu tombol ajakan.</li>
+                  <li>Judul serif berukuran besar; kata kunci diberi warna pudar sebagai penekanan.</li>
+                  <li>Bagian <em>selected works</em> berupa gambar lebar, bukan kartu berbingkai.</li>
+                  <li>Navigasi teks polos di kanan atas, tanpa logo gambar dan tanpa menu bertingkat.</li>
+                </ul>
+              </div>
+
+              <div class="sheet__col">
+                <h4 class="sheet__h">Keputusan</h4>
+                <ol class="decisions">
+                  <li>
+                    <strong>Tipografi sebagai gambar.</strong>
+                    Judul besar mengambil ruang yang biasanya dipakai ilustrasi; halaman
+                    tetap terasa penuh tanpa satu pun foto di bagian atas.
+                  </li>
+                  <li>
+                    <strong>Dua warna teks.</strong>
+                    Hitam untuk pesan utama, abu-krem untuk kata kedua. Penekanan terjadi
+                    tanpa menambah warna merek baru.
+                  </li>
+                  <li>
+                    <strong>Karya di atas penjelasan.</strong>
+                    Gambar proyek muncul sebelum daftar layanan, jadi bukti dilihat lebih
+                    dulu daripada janji.
+                  </li>
+                </ol>
+              </div>
+            </div>
+
+            <ul class="chips" aria-label="Teknologi Brilio">
+              <li>HTML</li><li>CSS</li><li>Tipografi</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Fotfolio Caca -->
+        <article class="work" id="work-caca">
+          <figure class="work__media">
+            <a class="work__media__link" href="assets/img/proyek-caca-full.jpg" data-caption="Fotfolio — portofolio fotografi">
+              <img src="assets/img/proyek-caca.jpg" alt="Tangkapan layar halaman depan Fotfolio: foto danau di kawah gunung dengan tulisan besar i am web desinger"
+                 width="1326" height="746" loading="lazy">
+            </a>
+            <figcaption class="work__tag"><span>04</span>Portofolio fotografi</figcaption>
+          </figure>
+
+          <header class="work__head">
+            <span class="work__num">04</span>
+            <div class="work__id">
+              <h3 class="work__title">Fotfolio</h3>
+              <p class="work__lede">Portofolio satu halaman: foto layar penuh, profil singkat, daftar layanan, dan galeri karya.</p>
+            </div>
+            <p class="work__meta">Halaman pribadi<br>2026</p>
+            <p class="work__stack">HTML · CSS · JavaScript</p>
+          </header>
+
+          <div class="work__body">
+            <div class="sheet">
+              <div class="sheet__col">
+                <h4 class="sheet__h">Masalah</h4>
+                <p>
+                  Portofolio fotografi biasanya berhenti di galeri gambar. Pengunjung
+                  tidak tahu apa yang bisa dipesan, siapa pemiliknya, dan bagaimana
+                  menghubunginya tanpa menggulir jauh ke bawah.
+                </p>
+
+                <h4 class="sheet__h">Yang dibangun</h4>
+                <ul class="ticks">
+                  <li>Hero foto lanskap layar penuh dengan satu kalimat peran di tengahnya.</li>
+                  <li>Navigasi teks di kanan atas: home, about, service, contact.</li>
+                  <li>Bagian about berisi foto potret di kiri dan paragraf perkenalan di kanan.</li>
+                  <li>Enam kartu layanan berikon: development, branding, web design, dan variasinya.</li>
+                  <li>Galeri <em>recent work</em> dengan filter kategori di atas kisi foto.</li>
+                </ul>
+              </div>
+
+              <div class="sheet__col">
+                <h4 class="sheet__h">Keputusan</h4>
+                <ol class="decisions">
+                  <li>
+                    <strong>Foto jadi latar, bukan hiasan.</strong>
+                    Hero memakai satu foto besar tanpa bingkai dan tanpa gradien gelap,
+                    jadi kesan pertama langsung terasa sebagai karya fotografi.
+                  </li>
+                  <li>
+                    <strong>Teks tetap terbaca di atas gambar.</strong>
+                    Tulisan putih berukuran besar diletakkan di area foto yang paling
+                    terang, sehingga tidak perlu lapisan gelap tambahan.
+                  </li>
+                  <li>
+                    <strong>Urutan dari kenalan ke bukti.</strong>
+                    About, layanan, baru galeri: pengunjung mengenal pemilik halaman
+                    sebelum menilai hasil kerjanya.
+                  </li>
+                </ol>
+              </div>
+            </div>
+
+            <ul class="chips" aria-label="Teknologi Fotfolio">
+              <li>HTML</li><li>CSS</li><li>Galeri</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= CARA KERJA ================= -->
+    <section class="sec sec--ink" id="cara-kerja">
+      <div class="wrap">
+        <header class="sec__head">
+          <p class="sec__num">03</p>
+          <h2 class="sec__title">Cara kerja</h2>
+          <p class="sec__note">Lima kebiasaan yang menentukan hasilnya.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__n">01</span>
+            <h3 class="step__h">Pahami alurnya</h3>
+            <p>Sebelum menulis kode, saya gambarkan siapa melakukan apa dan data apa
+               yang berpindah. Kalau alurnya belum jelas, antarmuka hanya akan menutupi
+               kebingungan.</p>
+          </li>
+          <li class="step">
+            <span class="step__n">02</span>
+            <h3 class="step__h">Skema dulu</h3>
+            <p>Relasi, aturan, dan status ditentukan sebelum satu halaman dibuat.
+               Kesalahan di sini paling mahal diperbaiki nanti.</p>
+          </li>
+          <li class="step">
+            <span class="step__n">03</span>
+            <h3 class="step__h">Satu alur utuh</h3>
+            <p>Dari klik sampai data tersimpan diuji sebagai satu jalur, bukan potongan
+               layar yang terlihat benar sendiri.</p>
+          </li>
+          <li class="step">
+            <span class="step__n">04</span>
+            <h3 class="step__h">Uji sisi jeleknya</h3>
+            <p>Data kosong, input salah, tombol ditekan dua kali, koneksi putus.
+               Di situlah aplikasi biasanya baru terlihat.</p>
+          </li>
+          <li class="step">
+            <span class="step__n">05</span>
+            <h3 class="step__h">Tulis batasnya</h3>
+            <p>Yang belum selesai ditulis belum selesai. Lebih baik terlihat jujur
+               daripada terlihat lengkap.</p>
+          </li>
+        </ol>
+
+        <p class="steps__note">
+          Tidak ada rahasia di baliknya: sebagian besar waktu habis di langkah pertama dan keempat.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= ALAT ================= -->
+    <section class="sec" id="alat">
+      <div class="wrap">
+        <header class="sec__head">
+          <p class="sec__num">04</p>
+          <h2 class="sec__title">Alat</h2>
+          <p class="sec__note">Yang dipakai sehari-hari, tanpa persentase karangan.</p>
+        </header>
+
+        <div class="tools">
+          <div class="tool">
+            <span class="tool__k">Antarmuka</span>
+            <span class="tool__v">HTML · CSS · JavaScript </span>
+          </div>
+          <div class="tool">
+            <span class="tool__k">Server</span>
+            <span class="tool__v">PHP · Laravel · Java </span>
+          </div>
+          <div class="tool">
+            <span class="tool__k">Data</span>
+            <span class="tool__v">MySQL </span>
+          </div>
+          <div class="tool">
+            <span class="tool__k">Alat</span>
+            <span class="tool__v">Git ·  VS Code  ·  herd</span>
+          </div>
+          <div class="tool">
+            <span class="tool__k">Sedang dipelajari</span>
+            <span class="tool__v">Pengujian otomatis · Keamanan web · Desain antarmuka</span>
+          </div>
+        </div>
+
+        <p class="tools__note">
+          Tidak ada persentase. Kalau ingin tahu sejauh mana, lihat kode dan proyeknya.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= KONTAK ================= -->
+    <section class="sec sec--contact" id="kontak">
+      <div class="wrap">
+        <div class="contact">
+          <p class="eyebrow eyebrow--light">05 · Kontak</p>
+          <h2 class="contact__title">Mari<br><em>bicara.</em></h2>
+          <p class="contact__lede">
+            Saya membalas dalam satu sampai dua hari. Untuk hal cepat, WhatsApp lebih aman.
+            Terbuka untuk proyek kecil, kerja sama, atau pertanyaan soal kode.
+          </p>
+
+          <ul class="links">
+            <li>
+              <a href="mailto:aditiarizky384@gmail.com">
+                <span class="links__k">Email</span>
+                <span class="links__v">aditiarizky384@gmail.com</span>
+                <span class="links__a" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/6281386338583" target="_blank" rel="noopener">
+                <span class="links__k">WhatsApp</span>
+                <span class="links__v">+62 813-8633-8583</span>
+                <span class="links__a" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/adit" target="_blank" rel="noopener">
+                <span class="links__k">GitHub</span>
+                <span class="links__v">github.com/ydek23-ui</span>
+                <span class="links__a" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+
+          <p class="contact__meta">Indonesia · WIB (GMT+7) · Balasan 1–2 hari</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <p>© 2026 Adit · HTML, CSS, dan JavaScript</p>
+      <a href="#atas">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
